@@ -84,11 +84,11 @@ public class MundoRobo {
                 } else if (robo2Aqui) {
                     sb.append("[").append(robo2.getCor().charAt(0)).append("]");
                 } else if (comidaHorizontal == i && comidaVertical == j) {
-                    sb.append("[🍎]");
+                    sb.append("[X]");
                 } else if (obstaculos[i][j] instanceof Bomba) {
-                    sb.append("[💣]");
+                    sb.append("[B]");
                 } else if (obstaculos[i][j] instanceof Rocha) {
-                    sb.append("[🪨]");
+                    sb.append("[R]");
                 } else {
                     sb.append("[·]");
                 }
